@@ -1,0 +1,123 @@
+/* --- RESET & GLOBAL STYLE (Latar Belakang Warm Ivory) --- */
+body {
+  font-family: "Inter", sans-serif;
+  color: #57534e; /* Warna teks abu-abu kecokelatan hangat (Stone), sangat serasi dengan Ivory */
+  background-color: #fdfbf7; /* Warna Ivory/Gading asli yang lembut dan mewah */
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+/* --- NAVBAR (Efek Blending dengan Latar Ivory) --- */
+.navbar-fixed {
+  background-color: rgba(253, 251, 247, 0.8) !important; /* Mengikuti warna Ivory */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.01);
+  transition: all 0.3s ease;
+}
+
+/* --- HERO SECTION --- */
+.blob-bg {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  filter: blur(40px);
+  opacity: 0.35; /* Blob dibuat transparan agar menyatu lembut */
+}
+
+.profile-img {
+  position: relative;
+  z-index: 2;
+  border-radius: 24px;
+  transition: transform 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.profile-img:hover {
+  transform: scale(1.02) translateY(-4px);
+}
+
+/* --- TOMBOL TO TOP (Soft Pink Shadow) --- */
+#to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 9999;
+  width: 46px;
+  height: 46px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(224, 172, 181, 0.2); /* Shadow warna pink tipis */
+  transition: all 0.3s ease;
+}
+
+#to-top:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(224, 172, 181, 0.35);
+}
+
+/* --- SKEMA WARNA BARU: SOFT DUSTY PINK --- */
+.text-primary-custom {
+  color: #daaba3; /* Warna Utama: Soft Dusty Pink yang kalem dan mewah */
+}
+
+.bg-primary-custom {
+  background-color: #daaba3;
+}
+
+/* Link Judul Portofolio / Blog */
+.link-primary-custom {
+  transition: color 0.2s ease;
+}
+.link-primary-custom:hover {
+  color: #be8e87; /* Pink agak gelap saat di-hover */
+}
+
+/* --- TOMBOL UTAMA (Soft Rounded Premium) --- */
+.btn-primary-custom {
+  background-color: #daaba3 !important;
+  border-color: #daaba3 !important;
+  color: white !important;
+  padding: 0.6rem 1.4rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+  border-radius: 12px !important; /* Sudut membulat estetik */
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: 0 6px 18px rgba(218, 171, 163, 0.25); /* Bayangan pink transparan super smooth */
+}
+
+.btn-primary-custom:hover {
+  background-color: #be8e87 !important;
+  border-color: #be8e87 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(218, 171, 163, 0.45);
+}
+
+/* --- INTERAKSI CARD PORTFOLIO & BLOG --- */
+.card {
+  background-color: #ffffff !important;
+  border-radius: 16px !important;
+  transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 35px rgba(218, 171, 163, 0.08) !important; /* Bayangan hover mengikuti rona pink */
+}
+
+.card-img-top {
+  border-top-left-radius: 16px !important;
+  border-top-right-radius: 16px !important;
+  transition: transform 0.6s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.03);
+}
